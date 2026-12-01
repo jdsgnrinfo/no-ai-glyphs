@@ -1,0 +1,9 @@
+{
+  "name": "no-ai-glyphs",
+  "description": "Eliminates AI-typical typographic tics (em-dashes, middle dots, Unicode pseudo-icons) and generic AI UI patterns (uppercase tracked eyebrow tags above headings), enforcing Lucide vector icons by default.",
+  "suggestedPrompts": [
+    "Audit this repository for em-dashes, middle dots, Unicode arrows, and eyebrow tags above headings",
+    "Replace all Unicode arrows and checkmarks in our UI components with Lucide icons",
+    "Clean up AI typographic artifacts from our landing page copy and components"
+  ]
+}
